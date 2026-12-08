@@ -33,6 +33,8 @@ A multiplayer mod project that is not finished yet.
   - gui
   - logic
 
+AI做GUI时用↓
+
 ## GUI 实现清单（Java 侧）
 
 > 四个页面里 **没有任何 JavaScript**，这份文档就是「Java 侧要写什么」的完整清单：
