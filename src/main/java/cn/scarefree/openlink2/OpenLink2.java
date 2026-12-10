@@ -22,6 +22,7 @@ import javax.crypto.SecretKey;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 
+//TODO: 增加packagemode，修改StoragePath至游戏目录下
 @SuppressWarnings("LoggingSimilarMessage")
 public class OpenLink2 {
 
